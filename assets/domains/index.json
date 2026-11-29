@@ -1,0 +1,493 @@
+{
+  "ai-meeting-transcription-tools": {
+    "w": 200,
+    "h": 180,
+    "credit": "Sony ECM-MS907 stereo microphone · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sony-Microphone-ECM-MS907.jpg"
+  },
+  "baby-monitors": {
+    "w": 188,
+    "h": 200,
+    "credit": "Lorex digital video baby monitor, parent unit and camera · photo by Kingrattus, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Digital_Video_Monitor_Lorex.JPG"
+  },
+  "carry-on-backpacks": {
+    "w": 148,
+    "h": 200,
+    "credit": "Quechua hiking backpack · photo by Fructibus, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Quechua_backpack_-_B.jpg"
+  },
+  "home-air-purifiers": {
+    "w": 110,
+    "h": 200,
+    "credit": "Rowenta Intense Pure Air air purifier · photo by Morn, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rowenta_Intense_Pure_Air_air_purifier.jpg"
+  },
+  "noise-cancelling-headphones": {
+    "w": 113,
+    "h": 200,
+    "credit": "Sony MDR-CD580 over-ear headphones · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sony-MDR-CD580-Headphones.jpg"
+  },
+  "office-chairs": {
+    "w": 141,
+    "h": 200,
+    "credit": "Leather executive office chair · photo by Francis Flinch, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leather_executive_chair.jpg"
+  },
+  "laptops": {
+    "w": 200,
+    "h": 171,
+    "credit": "Apple MacBook Air (Retina, space grey), open · photo by NiloGlock, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(3rd_generation,_space_gray).png"
+  },
+  "phones": {
+    "w": 98,
+    "h": 200,
+    "credit": "Apple iPhone 17 Pro Max in Cosmic Orange, back · photo by Ahmad Ali Karim, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cosmic_Orange_iPhone_17_Pro_Max.jpg"
+  },
+  "cameras": {
+    "w": 200,
+    "h": 154,
+    "credit": "Sony Alpha A700 digital SLR camera · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sony-Alpha-A700-Front.jpg"
+  },
+  "running-shoes": {
+    "w": 200,
+    "h": 186,
+    "credit": "Nike Air Max running shoe, 2000 · Museum Rotterdam, public domain (CC0)",
+    "source_url": "https://www.europeana.eu/item/700/europeana_fashion_91282_1_2"
+  },
+  "mattresses": {
+    "w": 200,
+    "h": 128,
+    "credit": "Pillow in pink linen (a doll's pillow) · Upplands Museum, public domain (CC0)",
+    "source_url": "https://www.europeana.eu/item/91617/upmu_object_UM16086"
+  },
+  "skincare": {
+    "w": 52,
+    "h": 200,
+    "credit": "Moisturex moisturising cream, 150 g pump bottle · photo by Veera.sj, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Moisturex_containers_25g,_100g_bottles_and_150g_pump.JPG"
+  },
+  "kitchen-appliances": {
+    "w": 191,
+    "h": 200,
+    "credit": "Oster 2-slice toaster · photo by Shenderson1, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oster_2-Slice_Toaster.jpg"
+  },
+  "bicycles": {
+    "w": 200,
+    "h": 121,
+    "credit": "Bianchi Specialissima racing bicycle · Technoseum, Mannheim, public domain (CC0)",
+    "source_url": "https://www.europeana.eu/item/249/item_LZ5YCKJ4S4XPV7VLZ5FBZGOZ2XYZA25W"
+  },
+  "cars": {
+    "w": 200,
+    "h": 64,
+    "credit": "Red Dodge Viper model car · photo by Samiknoov, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Red_model_car.jpg"
+  },
+  "toys": {
+    "w": 147,
+    "h": 200,
+    "credit": "Teddy bear · Pärnu Museum (via Estonian e-Repository), public domain (CC0)"
+  },
+  "furniture": {
+    "w": 151,
+    "h": 200,
+    "credit": "Charles and Ray Eames, LCW (Lounge Chair Wood) · Honolulu Museum of Art, photo by Hiart, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames,_Honolulu_Museum_of_Art_4410.1.JPG"
+  },
+  "films": {
+    "w": 186,
+    "h": 200,
+    "credit": "Kodak Supermatic AV 150 sound film projector, Kodak, 1970s · Technoseum, Mannheim, public domain (CC0)"
+  },
+  "series": {
+    "w": 200,
+    "h": 184,
+    "credit": "TiVo remote control · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tivo-remote.jpg"
+  },
+  "documentaries": {
+    "w": 200,
+    "h": 195,
+    "credit": "Sony Video 8 Pro camcorder · Technoseum, Mannheim, public domain (CC0)",
+    "source_url": "https://www.europeana.eu/item/249/item_6AGSBLMH6SNN5OK4IVJ37PWGZFVQB5WL"
+  },
+  "online-videos": {
+    "w": 200,
+    "h": 159,
+    "credit": "USB webcam · photo by WrS.tm.pl, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:USB_webcam_for_PC.jpg"
+  },
+  "live-sport": {
+    "w": 163,
+    "h": 200,
+    "credit": "Nike football, 2000 · Riksidrottsmuseet (Swedish Sports Museum), public domain (CC0)",
+    "source_url": "https://www.europeana.eu/item/847/RIM_item_5279"
+  },
+  "music": {
+    "w": 64,
+    "h": 200,
+    "credit": "Fender Stratocaster electric guitar · photo by Stra2caster, edited by Atlantictire, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fender_Stratocaster_004-2.jpg"
+  },
+  "podcasts": {
+    "w": 77,
+    "h": 200,
+    "credit": "Blue Yeti USB microphone · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yeti-USB-Microphone.jpg"
+  },
+  "audiobooks": {
+    "w": 198,
+    "h": 200,
+    "credit": "Apple AirPods 4 in their open charging case · photo by AppleFans 1, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Airpods_4.jpg"
+  },
+  "research-papers": {
+    "w": 65,
+    "h": 200,
+    "credit": "Microscope · Estonian Health Museum, public domain (CC0)"
+  },
+  "books": {
+    "w": 136,
+    "h": 200,
+    "credit": "Hardcover guidebook (Baedeker, Paris) · photo by heied, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Baedeker_Paris_1860_Hardcover_guide_book_Frontcover.jpg"
+  },
+  "news-sources": {
+    "w": 126,
+    "h": 200,
+    "credit": "Newspaper 'Pernausche Zeitung' no. 84, 1900 · Pärnu Museum (via Estonian e-Repository), public domain (CC0)"
+  },
+  "newsletters": {
+    "w": 200,
+    "h": 92,
+    "credit": "Airmail envelope · photo by Almanaque Lusofonista, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Envelope_cores_do_Brasil.JPG"
+  },
+  "datasets": {
+    "w": 200,
+    "h": 151,
+    "credit": "Hard disk drive · photo by Zzubnik, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hard-drive.jpg"
+  },
+  "benchmarks": {
+    "w": 171,
+    "h": 200,
+    "credit": "Stopwatch · photo by Liilia Moroz, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stopwatch_made_in_USSR.jpg"
+  },
+  "destinations": {
+    "w": 100,
+    "h": 200,
+    "credit": "Terrestrial Globe, James Wilson (American), 1828 · The Metropolitan Museum of Art, public domain (CC0)"
+  },
+  "hotels": {
+    "w": 200,
+    "h": 164,
+    "credit": "Service bell · photo by n.raveender, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Calling_bell.jpg"
+  },
+  "flights": {
+    "w": 200,
+    "h": 52,
+    "credit": "Airliner (Boeing 737) · photo by Alf van Beem, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CN-RGV_Royal_Air_Maroc_Boeing_737-85P(WL),_takeoff_from_Schiphol_(EHAM-AMS)_runway_36L_pic2.JPG"
+  },
+  "neighbourhoods-to-stay-in": {
+    "w": 200,
+    "h": 65,
+    "credit": "Street name sign · photo by A.-K. D., public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Street_name_sign_The_Ring.png"
+  },
+  "itineraries": {
+    "w": 138,
+    "h": 200,
+    "credit": "Passport · photo by Rindo75, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Current_cover_Cuban_passport.JPG"
+  },
+  "museums-and-sights": {
+    "w": 200,
+    "h": 119,
+    "credit": "Binoculars · photo by Jiafei Slay Queen, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Red_binoculars.jpg"
+  },
+  "restaurants": {
+    "w": 122,
+    "h": 200,
+    "credit": "Knife, Fork, and Spoon, Germany, possibly Augsburg, c. 1725 · Cleveland Museum of Art, public domain (CC0)"
+  },
+  "recipes": {
+    "w": 200,
+    "h": 174,
+    "credit": "Measuring cups · photo by Estabiano, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Measuring_Cups.jpg"
+  },
+  "wine": {
+    "w": 47,
+    "h": 200,
+    "credit": "Wine bottle · photo by Mx. Granger, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Recougne_Bordeaux_Sup%C3%A9rieur_red_wine.jpg"
+  },
+  "caf-s": {
+    "w": 200,
+    "h": 163,
+    "credit": "Takeaway coffee cup · photo by Ccgxk, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Convenience-store-coffee-cup-famima-small-and-middle.jpg"
+  },
+  "grocery-brands": {
+    "w": 200,
+    "h": 189,
+    "credit": "Bowl of Fruity Pebbles cereal · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cereal-Fruity-Pebbles.jpg"
+  },
+  "artworks-and-prints": {
+    "w": 123,
+    "h": 200,
+    "credit": "Frame, Artist unknown, 1880–1915 · Art Institute of Chicago, public domain (CC0)"
+  },
+  "exhibitions": {
+    "w": 111,
+    "h": 200,
+    "credit": "Conference lanyard · photo by Ата, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WMCON18_lanyard.jpg"
+  },
+  "galleries": {
+    "w": 81,
+    "h": 200,
+    "credit": "Easel, Artist unknown, 1870–80 · Art Institute of Chicago, public domain (CC0)"
+  },
+  "photographers-and-illustrators": {
+    "w": 200,
+    "h": 178,
+    "credit": "Sliding box daguerreotype camera · Missouri Historical Society, public domain"
+  },
+  "apps": {
+    "w": 73,
+    "h": 200,
+    "credit": "Smartwatch · photo by Unnerving duck, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PineTime_smartwatch.jpg"
+  },
+  "software-libraries": {
+    "w": 200,
+    "h": 105,
+    "credit": "SanDisk Cruzer 4 GB USB flash drive · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg"
+  },
+  "ai-models": {
+    "w": 200,
+    "h": 140,
+    "credit": "Graphics card (NVIDIA GTX 1070) · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NVIDIA-GTX-1070-FoundersEdition-FL.jpg"
+  },
+  "agent-skills-and-plugins": {
+    "w": 200,
+    "h": 124,
+    "credit": "Expansion card (USB 2.0) · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer-USB2-card.jpg"
+  },
+  "cloud-services": {
+    "w": 200,
+    "h": 126,
+    "credit": "Running Horse Weather Vane, Alvin L. Jewell, c. 1860 · Art Institute of Chicago, public domain (CC0)"
+  },
+  "developer-tools": {
+    "w": 200,
+    "h": 78,
+    "credit": "Keyboard (IBM Model M) · photo by BorgHunter, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IBM_Model_M_keyboard_(US_layout_with_101_keys).jpg"
+  },
+  "online-courses": {
+    "w": 200,
+    "h": 150,
+    "credit": "Apple iPad (first generation) showing iBooks, 2010 · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1st-Gen-iPad-WiFi-iBooks.jpg"
+  },
+  "universities-and-programmes": {
+    "w": 200,
+    "h": 111,
+    "credit": "Academic cap (mortarboard) worn by Charles Lindbergh at Princeton, 1931 · Missouri Historical Society, public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Academic_Cap_Worn_by_Charles_Lindbergh_When_Receiving_Honorary_Masters_Degree_from_Princeton_University_-_DPLA_-_aa7449aaa72af3f26d0d2963dd7423b8_(page_4).jpg"
+  },
+  "tutors": {
+    "w": 200,
+    "h": 150,
+    "credit": "Pencil · photo by 999real, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_Faber_Castell_2B_pencil_side_no_logo.jpg"
+  },
+  "textbooks": {
+    "w": 200,
+    "h": 136,
+    "credit": "Stack of textbooks · photo by K.lee, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg"
+  },
+  "jobs": {
+    "w": 200,
+    "h": 138,
+    "credit": "Briefcase · Gerald R. Ford Presidential Museum, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gerald_R._Ford%27s_briefcase.JPG"
+  },
+  "candidates": {
+    "w": 172,
+    "h": 200,
+    "credit": "Striped necktie · photo by Anders Baggibyr, CC0, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Royal_Observer_Corps_necktie.jpg"
+  },
+  "freelancers-and-agencies": {
+    "w": 170,
+    "h": 200,
+    "credit": "Anglepoise desk lamp · photo by Daderot, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Type_1227_desk_lamp,_Anglepoise,_designed_by_George_Carwardine,_manufactured_by_Herbert_Terry_and_Sons,_1935_-_Design_Museum,_Kensington_-_London_-_DSC01571.jpg"
+  },
+  "contractors": {
+    "w": 178,
+    "h": 200,
+    "credit": "Cordless drill · photo by Fructibus, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cordless_electric_(screw)_drill.jpg"
+  },
+  "doctors-and-clinics": {
+    "w": 200,
+    "h": 103,
+    "credit": "Stethoscope · TECHNOSEUM, Mannheim, public domain (CC0), via Europeana",
+    "source_url": "https://www.europeana.eu/item/249/item_FENM5D7D7SUVOMI25OCZE4VUSHHPPXOP"
+  },
+  "therapists": {
+    "w": 152,
+    "h": 200,
+    "credit": "Box of tissues · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kleenex-small-box.jpg"
+  },
+  "health-insurance-plans": {
+    "w": 200,
+    "h": 128,
+    "credit": "First-aid kit · TECHNOSEUM, Mannheim, public domain (CC0), via Europeana",
+    "source_url": "https://www.europeana.eu/item/249/item_2Y6SSFHYXDPIOQXGAX4EO7AI32CVK22Q"
+  },
+  "supplements": {
+    "w": 96,
+    "h": 200,
+    "credit": "Multivitamin bottle · photo by Mike1024, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Multivitamins_complete_a_to_z_250_tablets.jpg"
+  },
+  "gyms-and-trainers": {
+    "w": 148,
+    "h": 200,
+    "credit": "Kettlebell, 24 kg · Estonian Sports and Olympic Museum, public domain (CC0), via Europeana",
+    "source_url": "https://www.europeana.eu/item/401/item_27NTPEZ3KPZ3ZGOGZQKADHXQT67NMMMW"
+  },
+  "bank-accounts": {
+    "w": 200,
+    "h": 182,
+    "credit": "Piggy bank · photo by FriedC, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Korea_piggy_bank.jpg"
+  },
+  "credit-cards": {
+    "w": 200,
+    "h": 123,
+    "credit": "Bank card, KB Kookmin Bank “Nori” check card · photo by Ox1997cow, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kookmin_Bank_Debit_Card_Nori.jpg"
+  },
+  "funds": {
+    "w": 198,
+    "h": 200,
+    "credit": "Hollandse dukaat (ducat), anonymous, 1738 · Rijksmuseum, public domain (CC0)"
+  },
+  "insurance": {
+    "w": 200,
+    "h": 193,
+    "credit": "Umbrella · Rijksmuseum, public domain",
+    "source_url": "https://www.europeana.eu/item/90402/BK_1967_92"
+  },
+  "mortgages": {
+    "w": 200,
+    "h": 156,
+    "credit": "House keys · photo by Eviatar Bach, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Keys_with_pink_background.JPG"
+  },
+  "apartments": {
+    "w": 155,
+    "h": 200,
+    "credit": "Deurklopper met draakornament (door knocker), 1500–1600 · Rijksmuseum, public domain (CC0)"
+  },
+  "neighbourhoods": {
+    "w": 200,
+    "h": 157,
+    "credit": "Rural mailbox, Deschler Mailbox Co. · National Postal Museum, Smithsonian, public domain (CC0)",
+    "source_url": "https://postalmuseum.si.edu/object/npm_1992.2002.166"
+  },
+  "movers": {
+    "w": 111,
+    "h": 200,
+    "credit": "Hand truck · photo by Hyena, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hand_truck.jpg"
+  },
+  "plumbers-and-electricians": {
+    "w": 115,
+    "h": 200,
+    "credit": "Digital multimeter · photo by Ranjithkumar Murugesan, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DT830D_DIGITAL_MULTIMETER.jpg"
+  },
+  "schools": {
+    "w": 140,
+    "h": 200,
+    "credit": "Crayola crayon pack · photo by a Wikipedia contributor, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Crayola-Tower-Pack.jpg"
+  },
+  "concerts": {
+    "w": 83,
+    "h": 200,
+    "credit": "Faience violin, anonymous, c. 1705–1710 · Rijksmuseum, public domain (CC0)"
+  },
+  "events": {
+    "w": 200,
+    "h": 50,
+    "credit": "Festival wristband · photo by Editor5807, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Isle_of_Wight_Festival_2007_wristband.JPG"
+  },
+  "venues": {
+    "w": 195,
+    "h": 200,
+    "credit": "Chandelier, brass, Netherlands, second half of the 17th century · The Metropolitan Museum of Art, public domain (CC0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chandelier_MET_SLP2492-alternate.jpg"
+  },
+  "games": {
+    "w": 200,
+    "h": 174,
+    "credit": "DualShock 4 controller, Sony, 2013 · photo by Evan-Amos, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DualShock_4.jpg"
+  },
+  "sports-clubs": {
+    "w": 199,
+    "h": 200,
+    "credit": "Basketball · Estonian Sports and Olympic Museum, public domain (CC0), via Europeana",
+    "source_url": "https://www.europeana.eu/item/401/item_WXQXJWCMGRFDLFXN2LEU3PNBKLKNFD7V"
+  },
+  "lawyers": {
+    "w": 200,
+    "h": 143,
+    "credit": "Gavel · Grand Lodge of North Carolina, public domain, via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gavel_made_from_the_wood_of_the_Council_Oak_-_DPLA_-_b7f186d713ff7511f8ff49e7d2c3b87b_(page_3).jpg"
+  },
+  "accountants": {
+    "w": 123,
+    "h": 200,
+    "credit": "Pocket calculator · Estonian History Museum, public domain (CC0), via Europeana",
+    "source_url": "https://www.europeana.eu/item/401/item_BF264YLIOCFOHAVA4XQ3CVCU6KGZNNVP"
+  },
+  "financial-advisers": {
+    "w": 200,
+    "h": 89,
+    "credit": "Fountain pen · photo by Mantelmoewe, public domain (CC0), via Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kaweco_Perkeo.jpg"
+  },
+  "charities-to-give-to": {
+    "w": 159,
+    "h": 200,
+    "credit": "Collection tin, c. 1930 · Rijksmuseum, public domain",
+    "source_url": "https://www.europeana.eu/item/90402/NG_1998_12"
+  }
+}
